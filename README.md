@@ -71,7 +71,7 @@ smart-study-assistant/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/smart-study-assistant.git
+git clone https://github.com/ayushniet01/smart-study-assistant.git
 cd smart-study-assistant
 ```
 
